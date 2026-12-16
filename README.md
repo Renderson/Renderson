@@ -6,7 +6,7 @@
 
 ------------------
 
-- 📱  Android Developer | Kotlin
+- 📱 Senior Mobile Developer | Android Kotlin & Compose | iOS Swift & SwiftUI
 - 📧 E-mail:  renderson.cs@gmail.com
 
 -------------------
